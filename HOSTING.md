@@ -23,3 +23,7 @@ Nothing else is needed: no build step and no server code. Any static web server 
 - Fonts (Lato) load from Google Fonts, so they need an internet connection.
 - The browser may log two harmless 404s for `{{slideImg}}` and `{{c.img}}`: it tries those placeholders for a moment before the page fills in the real pictures.
 - Nothing in the demo buys, pays or sends anything.
+
+## Full screen on a phone
+
+`manifest.webmanifest` and the icons let the demo be added to a phone's Home Screen. Opened from that icon it runs full screen, with no browser bar. Inside the Frega app itself this is not needed if the app is already installed to the Home Screen.
