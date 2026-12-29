@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer: collected</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{max-width:440px;margin-left:auto!important;margin-right:auto!important}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+body{margin:0;font-family:'Lato',system-ui,sans-serif;color:#000}
+a{color:#1A38B9}a:hover{color:#0F2580}
+.ic{display:inline-block;flex:none;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.px{padding-left:26.67px;padding-right:26.67px}
+.hs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tile{flex:none;width:78px;height:78px;box-sizing:border-box;border-radius:8px;background:#E6E6E6;display:grid;grid-template-rows:36px 16px;row-gap:7px;justify-items:center;align-content:center;font-size:12.7px;line-height:16px;white-space:nowrap;color:#444;border:none;font-family:inherit;cursor:pointer;text-decoration:none;padding:0}.tile>.ic{align-self:center}.tile>span:last-child{align-self:start}
+.fld{width:100%;box-sizing:border-box;min-width:0;height:30px;border:1px solid #717171;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:6.67px;padding:0 4px;font-size:13.33px;line-height:1;white-space:nowrap;background:#fff;font-family:inherit;color:#000;cursor:pointer}
+.circ{width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;border:none;cursor:pointer;padding:0}
+.navl{display:grid;grid-template-rows:24px auto;row-gap:5px;justify-items:center;font-size:11px;line-height:14px;color:#000;text-decoration:none;width:60px}.navl>.ic{align-self:center}
+.pill{flex:1;height:45px;border-radius:999px;border:none;font-family:inherit;font-size:16px;font-weight:700;color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.btnO{display:flex;align-items:center;justify-content:center;height:52px;border-radius:999px;background:#FF700D;color:#fff;font:inherit;font-size:17px;font-weight:900;text-decoration:none;border:none;width:100%;cursor:pointer}
+.btn2{display:flex;align-items:center;justify-content:center;height:46px;border-radius:999px;background:#fff;color:#000;font:inherit;font-size:16px;font-weight:700;text-decoration:none;border:1.5px solid #D9DBDE;width:100%;cursor:pointer;box-sizing:border-box}
+.card{background:#fff;border:1px solid #E6E8EA;border-radius:14px;padding:14px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.lbl{display:block;margin:0 0 6px;font-size:14px;font-weight:700;color:#3A3A3A}
+.inp{width:100%;box-sizing:border-box;height:48px;border:1.5px solid #D9DBDE;border-radius:12px;padding:0 14px;font:inherit;font-size:16px;background:#fff}
+.p{margin:0;font-size:15px;line-height:1.45;color:#3A3A3A}
+.chipv{display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 8px;border-radius:999px;font-size:12px;font-weight:900;white-space:nowrap}
+.sec{margin:20px 0 8px;font-size:13px;font-weight:900;letter-spacing:.4px;color:#6A6A6A}
+</style>
+<style>
+.i-bars{-webkit-mask-image:url(./assets/8753dc0d183f7c04229f92e30f0e5ab8.png);mask-image:url(./assets/8753dc0d183f7c04229f92e30f0e5ab8.png)}
+.i-home{-webkit-mask-image:url(./assets/d970e9c3b33614c8770ac6f0da5bf8cd.png);mask-image:url(./assets/d970e9c3b33614c8770ac6f0da5bf8cd.png)}
+.i-video{-webkit-mask-image:url(./assets/cbbbd0d897a98839b369e6095d34c993.png);mask-image:url(./assets/cbbbd0d897a98839b369e6095d34c993.png)}
+.i-cog{-webkit-mask-image:url(./assets/c48a79fa068445b14c6b6d86522da1db.png);mask-image:url(./assets/c48a79fa068445b14c6b6d86522da1db.png)}
+.i-info{-webkit-mask-image:url(./assets/679c195280cf90d77b8951985f27bdb9.png);mask-image:url(./assets/679c195280cf90d77b8951985f27bdb9.png)}
+.i-qr{-webkit-mask-image:url(./assets/57cba8f99089d02ca236ff14aa4c2375.png);mask-image:url(./assets/57cba8f99089d02ca236ff14aa4c2375.png)}
+.i-share{-webkit-mask-image:url(./assets/d3ee740d5edc61b9b234087df2dd0add.svg);mask-image:url(./assets/d3ee740d5edc61b9b234087df2dd0add.svg)}
+.i-chat{-webkit-mask-image:url(./assets/9d682525d6803b6dccc2e4665fd3f79d.svg);mask-image:url(./assets/9d682525d6803b6dccc2e4665fd3f79d.svg)}
+.i-pa{-webkit-mask-image:url(./assets/0e17d266af1fb1b0ce871e8dae738d7c.png);mask-image:url(./assets/0e17d266af1fb1b0ce871e8dae738d7c.png)}
+.i-cri{-webkit-mask-image:url(./assets/3502840c3c5815050d6433daf99f5029.png);mask-image:url(./assets/3502840c3c5815050d6433daf99f5029.png)}
+.i-games{-webkit-mask-image:url(./assets/37348e25a224696f7a0dab91b2f12341.png);mask-image:url(./assets/37348e25a224696f7a0dab91b2f12341.png)}
+.i-star{-webkit-mask-image:url(./assets/7bb569dc50d9875f6c47898c7c82bdd2.png);mask-image:url(./assets/7bb569dc50d9875f6c47898c7c82bdd2.png)}
+.i-check{-webkit-mask-image:url(./assets/34d304734c76c5efe04190d86fa97a12.png);mask-image:url(./assets/34d304734c76c5efe04190d86fa97a12.png)}
+.i-coins{-webkit-mask-image:url(./assets/0c6014fb3e093b6d5c1d891a185c8982.png);mask-image:url(./assets/0c6014fb3e093b6d5c1d891a185c8982.png)}
+.i-bag{-webkit-mask-image:url(./assets/0e744833e062b4ee38f70f56e84d8fe1.png);mask-image:url(./assets/0e744833e062b4ee38f70f56e84d8fe1.png)}
+.i-utensils{-webkit-mask-image:url(./assets/9379a0f65fb3e858d7f5b8850c62e083.png);mask-image:url(./assets/9379a0f65fb3e858d7f5b8850c62e083.png)}
+.i-bed{-webkit-mask-image:url(./assets/54455673dc9e7476d0f2984922fb151e.png);mask-image:url(./assets/54455673dc9e7476d0f2984922fb151e.png)}
+.i-ticket{-webkit-mask-image:url(./assets/ed4899287486ddead49393e5c54d1128.png);mask-image:url(./assets/ed4899287486ddead49393e5c54d1128.png)}
+.i-search{-webkit-mask-image:url(./assets/a56e61cb68e28425fd218e5a717a0269.png);mask-image:url(./assets/a56e61cb68e28425fd218e5a717a0269.png)}
+.i-filter{-webkit-mask-image:url(./assets/66b875f5c1bf604b66a9a1b095168a49.png);mask-image:url(./assets/66b875f5c1bf604b66a9a1b095168a49.png)}
+.i-sort{-webkit-mask-image:url(./assets/565a59fe07060b7a014a26f289b4bae1.png);mask-image:url(./assets/565a59fe07060b7a014a26f289b4bae1.png)}
+.i-heart{-webkit-mask-image:url(./assets/e0f123562230e09eaeec99c293f674e0.png);mask-image:url(./assets/e0f123562230e09eaeec99c293f674e0.png)}
+.i-pin{-webkit-mask-image:url(./assets/254acde142672ba143f8ddf17a0522ef.png);mask-image:url(./assets/254acde142672ba143f8ddf17a0522ef.png)}
+.btnO{display:flex;align-items:center;justify-content:center;height:52px;border-radius:999px;background:#FF700D;color:#fff;font:inherit;font-size:17px;font-weight:900;text-decoration:none;border:none;width:100%;cursor:pointer}
+.btn2{display:flex;align-items:center;justify-content:center;height:46px;border-radius:999px;background:#fff;color:#000;font:inherit;font-size:16px;font-weight:700;text-decoration:none;border:1.5px solid #D9DBDE;width:100%;cursor:pointer;box-sizing:border-box}
+.card{background:#fff;border:1px solid #E6E8EA;border-radius:14px;padding:14px;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.lbl{display:block;margin:0 0 6px;font-size:14px;font-weight:700;color:#3A3A3A}
+.inp{width:100%;box-sizing:border-box;height:48px;border:1.5px solid #D9DBDE;border-radius:12px;padding:0 14px;font:inherit;font-size:16px;background:#fff}
+.p{margin:0;font-size:15px;line-height:1.45;color:#3A3A3A}
+.chipv{display:inline-flex;align-items:center;gap:5px;height:22px;padding:0 8px;border-radius:999px;font-size:12px;font-weight:900;white-space:nowrap}
+.sec{margin:20px 0 8px;font-size:13px;font-weight:900;letter-spacing:.4px;color:#6A6A6A}
+</style>
+</helmet>
+<div style="width:100%;height:100vh;min-height:812px;box-sizing:border-box;background:#fff;display:flex;flex-direction:column;position:relative;overflow:hidden"><div style="flex:none;background:linear-gradient(140deg,#4B12A0 0%,#7620E8 70%,#9A5BF0 100%);color:#fff;padding:14px 18px 12px"><div style="display:flex;align-items:center;justify-content:space-between;gap:10px"><a href="CustScan.dc.html" aria-label="Back" style="width:28px;height:28px;display:flex;align-items:center;justify-content:center;color:#fff;text-decoration:none;font-size:26px;line-height:1">&#8592;</a><span style="font-size:24px;font-weight:900;color:#fff;line-height:1">frega</span><span style='width:28px'></span></div><p style="margin:6px 0 0;text-align:center;font-size:13px;color:#E9DDFD">Scan</p></div><div style="flex:1;overflow-y:auto;min-height:0;background:#F6F7F7;padding:18px 20px 30px"><sc-if value="{{ ask }}"><p style="margin:0;font-size:13px;font-weight:900;letter-spacing:.4px;color:#6A6A6A">SCANNED AT</p><h2 style="margin:2px 0 0;font-size:22px;font-weight:900">Megasports Warehouse</h2><button onClick="{{ ta }}" class="card" style="display:flex;gap:12px;align-items:center;width:100%;margin-top:10px;padding:12px;font:inherit;text-align:left;cursor:pointer;color:#000"><span style="{{ ba }}">&#10003;</span><span aria-hidden="true" style="flex:none;width:48px;height:48px;border-radius:10px;background:#E9E2FB;display:flex;align-items:center;justify-content:center;font-size:26px">⌚</span><span style="flex:1"><b style="display:block;font-size:15.5px">Strivora X9 × 1</b><span style="font-size:13px;color:#5A5A5A">Your DealDrop · paid £607.50</span></span></button><button onClick="{{ tb }}" class="card" style="display:flex;gap:12px;align-items:center;width:100%;margin-top:10px;padding:12px;font:inherit;text-align:left;cursor:pointer;color:#000"><span style="{{ bb }}">&#10003;</span><span aria-hidden="true" style="flex:none;width:48px;height:48px;border-radius:10px;background:#E6F0FA;display:flex;align-items:center;justify-content:center;font-size:26px">🧦</span><span style="flex:1"><b style="display:block;font-size:15.5px">Running socks × 2</b><span style="font-size:13px;color:#5A5A5A">Your DealDrop · paid £9.00</span></span></button><button onClick="{{ tc }}" class="card" style="display:flex;gap:12px;align-items:center;width:100%;margin-top:10px;padding:12px;font:inherit;text-align:left;cursor:pointer;color:#000"><span style="{{ bc }}">&#10003;</span><span aria-hidden="true" style="flex:none;width:48px;height:48px;border-radius:10px;background:#FFF4D6;display:flex;align-items:center;justify-content:center;font-size:26px">&#129534;</span><span style="flex:1"><b style="display:block;font-size:15.5px">£24.00 paid today</b><span style="font-size:13px;color:#5A5A5A">+48 Growth Points</span></span></button><button onClick="{{ confirm }}" class="btnO" style="margin-top:18px;background:#7620E8">Confirm</button><p style="margin:10px 0 0;font-size:12.5px;color:#6A6A6A;text-align:center">Something wrong? Untick it and ask the staff.</p></sc-if><sc-if value="{{ done }}"><div style="margin-top:20px;text-align:center"><style>@keyframes fxp{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}</style><div aria-hidden="true" style="margin:0 auto;width:110px;height:110px;border-radius:50%;background:#7620E8;color:#fff;font-size:62px;display:flex;align-items:center;justify-content:center;animation:fxp 1.6s ease-in-out infinite">&#10003;</div><p style="margin:16px 0 0;font-size:26px;font-weight:900">COLLECTED</p><sc-if value="{{ gotA }}"><p style="margin:6px 0 0;font-size:18px;font-weight:700">Strivora X9 × 1</p></sc-if><sc-if value="{{ gotB }}"><p style="margin:4px 0 0;font-size:18px;font-weight:700">Running socks × 2</p></sc-if><p style="margin:4px 0 0;font-size:15px;color:#5A5A5A">Megasports Warehouse · 10:12am</p><sc-if value="{{ gotC }}"><p style="margin:12px 0 0;font-size:15px"><b>+48 Growth Points</b> for £24.00</p></sc-if><p style="margin:16px 0 0;font-size:13px;color:#6A6A6A">The staff can see this on their screen too.</p><a href="CustDrops.dc.html" class="btnO" style="margin-top:16px;background:#7620E8">Your DealDrops</a></div></sc-if></div><div style="position:sticky;bottom:0;z-index:4;background:#fff"><span aria-hidden="true" style="position:absolute;left:0;right:0;top:-14px;height:14px;background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,.14));pointer-events:none"></span><nav aria-label="Main" style="background:#fff;padding:12px 8px 8px;display:flex;justify-content:space-around;align-items:flex-start;flex:none">
+<a class="navl" href="HomeRev.dc.html"><span class="ic i-home" aria-hidden="true" style="width:24px;height:21px;background:#000;"></span><span>Home</span></a><a class="navl" href="ComingLater.dc.html"><span class="ic i-video" aria-hidden="true" style="width:27px;height:18px;background:#7A7A7A;"></span><span>Help</span></a><a class="navl" href="ComingLater.dc.html"><span class="ic i-cog" aria-hidden="true" style="width:23px;height:23px;background:#7A7A7A;"></span><span>Settings</span></a><a class="navl" href="ComingLater.dc.html"><span class="ic i-info" aria-hidden="true" style="width:23px;height:23px;background:#7A7A7A;"></span><span>Info</span></a>
+</nav><div style="background:#fff;padding:6px 0 8px;display:flex;justify-content:center;flex:none" aria-hidden="true"><span style="width:133px;height:5px;border-radius:3px;background:#000"></span></div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":375,"height":812}}'>
+class Component extends DCLogic {
+state = { a: true, b: true, c: true, done: false };
+  renderVals() { const s = this.state, box = (on) => 'flex:none;width:26px;height:26px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:16px;' + (on ? 'background:#7620E8;color:#fff' : 'background:#fff;border:2px solid #C9CDD2;color:#fff');
+    return { ta: () => this.setState({ a: !s.a }), tb: () => this.setState({ b: !s.b }), tc: () => this.setState({ c: !s.c }), ba: box(s.a), bb: box(s.b), bc: box(s.c), confirm: () => this.setState({ done: true }), ask: !s.done, done: s.done, gotA: s.a, gotB: s.b, gotC: s.c }; }
+}
+</script>
+</body>
+</html>

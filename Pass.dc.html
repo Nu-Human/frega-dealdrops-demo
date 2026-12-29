@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer: DealDrop ready to collect</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{max-width:440px;margin-left:auto!important;margin-right:auto!important}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+body{margin:0;font-family:'Lato',system-ui,sans-serif;color:#0B2545}
+a{color:#6A1FD6}a:hover{color:#4B12A0}
+.scr{width:100%;min-height:960px;box-sizing:border-box;background:#F5F6F6;display:flex;flex-direction:column;position:relative}
+.top{height:56px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 26.67px;font-size:15px;color:#4A5568}
+.bar{height:4px;background:#E3E6EA;margin:0 26.67px;border-radius:2px;flex:none}.bar i{display:block;height:4px;background:#7620E8;border-radius:2px}
+.h{font-size:26px;font-weight:900;margin:0;line-height:1.2}
+.sub{font-size:15px;color:#4A5568;margin:0;line-height:1.45}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#7620E8;color:#fff;padding:15px;border-radius:999px;font-size:17px;font-weight:700;text-decoration:none;border:none;font-family:inherit;cursor:pointer;width:100%;box-sizing:border-box}
+.btn:hover{color:#fff;background:#5E14C4}
+.btn2{display:flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid #7620E8;color:#6A1FD6;padding:13px;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none;background:#fff;font-family:inherit;cursor:pointer;width:100%;box-sizing:border-box}
+.card{background:#fff;border:1px solid #E3E6EA;border-radius:16px;padding:16px}
+.lbl{font-size:13px;color:#4A5568;margin:0 0 6px;font-weight:700;display:block}
+.step{width:38px;height:38px;border-radius:50%;border:1.5px solid #B48CF2;background:#fff;color:#6A1FD6;font:inherit;font-size:20px;font-weight:700;cursor:pointer}
+.ovl{position:absolute;inset:0;background:rgba(11,37,69,.55);display:flex;align-items:center;justify-content:center;padding:22px;z-index:5}
+.dlg{background:#fff;border-radius:20px;padding:22px 20px;width:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:12px}
+.tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+</style>
+</helmet>
+<div class="scr" style="background:#7620E8">
+<div class="top" style="color:#fff"><a href="CustDrops.dc.html" aria-label="Close" style="color:#fff"><span aria-hidden="true" style="display:inline-block;flex:none;width:24px;height:24px;padding:4.08px;box-sizing:border-box;background:currentColor;-webkit-mask:url(./assets/75a5c49e8c3f44adeee7afe9d9c0700a.svg) center/contain no-repeat content-box;mask:url(./assets/75a5c49e8c3f44adeee7afe9d9c0700a.svg) center/contain no-repeat content-box"></span></a><span style="font-weight:700">Ready to collect</span><span style="width:24px"></span></div>
+<div style="flex:1;padding:6px 26.67px 24px;display:flex;flex-direction:column;gap:14px">
+<sc-if value="{{ last }}" hint-placeholder-val="{{ false }}"><div role="status" style="background:#FFD400;color:#3A2A00;border-radius:16px;padding:12px 14px;display:flex;gap:10px;align-items:center"><span aria-hidden="true" style="font-size:22px">⏰</span><div style="font-size:14px;line-height:1.4"><b style="display:block;font-size:15.5px">Last day to collect</b>Collect by 5:30pm today, or choose below.</div></div></sc-if>
+<div style="background:#fff;border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px">
+<p style="margin:0;font-size:14px;font-weight:700;color:#0D6B47">Paid</p>
+<sc-if value="{{ goodsLook }}" hint-placeholder-val="{{ true }}"><div style="display:flex;gap:12px;align-items:center"><img src="./assets/c38d7dbdd26e4aa0d434d68e3775f1ed.jpg" alt="" style="width:76px;height:76px;border-radius:12px;object-fit:cover;flex:none"><div><h1 style="margin:0;font-size:20px;font-weight:900;line-height:1.25">Strivora X9</h1><p class="sub" style="font-size:14px">43mm · Titanium, Spark Orange · ×1 · £607.50</p></div></div></sc-if>
+<sc-if value="{{ food }}" hint-placeholder-val="{{ false }}"><div style="display:flex;gap:12px;align-items:center"><img src="./assets/e141835076109da48115097d77d03f69.jpg" alt="" style="width:76px;height:76px;border-radius:12px;object-fit:cover;flex:none"><div><h1 style="margin:0;font-size:20px;font-weight:900;line-height:1.25">Margherita pizza</h1><p class="sub" style="font-size:14px">12 inch · ×2 · £14.00</p></div></div></sc-if>
+<div style="font-size:14px">
+<sc-if value="{{ goodsLook }}" hint-placeholder-val="{{ true }}"><div style="display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #EEF0F2"><span style="color:#4A5568">Collect from</span><b style="text-align:right">Now · open till 5:30pm</b></div><div style="display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #EEF0F2"><span style="color:#4A5568">Collect by</span><b style="text-align:right">{{collectBy}}</b></div></sc-if>
+<sc-if value="{{ food }}" hint-placeholder-val="{{ false }}"><div style="display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #EEF0F2"><span style="color:#4A5568">Collect from</span><b style="text-align:right">Today · 12:00pm</b></div><div style="display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-top:1px solid #EEF0F2"><span style="color:#4A5568">Collect by</span><b style="text-align:right">Today · 9:00pm</b></div></sc-if>
+</div></div>
+<sc-if value="{{ goodsLook }}" hint-placeholder-val="{{ true }}"><a href="ComingLater.dc.html" target="_blank" rel="noopener" style="display:flex;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:12px 14px;text-decoration:none;color:#0B2545"><span aria-hidden="true" style="flex:none;font-size:24px">📍</span><span style="flex:1"><b style="display:block;font-size:15px">Megasports Warehouse</b><span style="font-size:13.5px;color:#4A5568">Blackpool · 1.2km</span></span><span style="flex:none;font-size:13.5px;font-weight:900;color:#6A1FD6">Map ›</span></a></sc-if>
+<sc-if value="{{ food }}" hint-placeholder-val="{{ false }}"><a href="ComingLater.dc.html" target="_blank" rel="noopener" style="display:flex;gap:12px;align-items:center;background:#fff;border-radius:16px;padding:12px 14px;text-decoration:none;color:#0B2545"><span aria-hidden="true" style="flex:none;font-size:24px">📍</span><span style="flex:1"><b style="display:block;font-size:15px">Farina e Fuoco</b><span style="font-size:13.5px;color:#4A5568">Blackpool · 0.6km</span></span><span style="flex:none;font-size:13.5px;font-weight:900;color:#6A1FD6">Map ›</span></a></sc-if>
+<a href="CustScan.dc.html" style="display:flex;align-items:center;justify-content:center;gap:10px;background:#E8296F;color:#fff;padding:18px;border-radius:999px;font-size:19px;font-weight:900;text-decoration:none"><span aria-hidden="true" style="display:inline-block;flex:none;width:26px;height:26px;padding:2.34px;box-sizing:border-box;background:#fff;-webkit-mask:url(./assets/dd909a07660e79734761ae63512bb61a.svg) center/contain no-repeat content-box;mask:url(./assets/dd909a07660e79734761ae63512bb61a.svg) center/contain no-repeat content-box"></span>Scan to Collect</a>
+<sc-if value="{{ last }}" hint-placeholder-val="{{ false }}"><div style="background:#fff;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px"><p style="margin:0;font-weight:900;font-size:16px">Can't make it today?</p>
+<sc-if value="{{ canExtend }}" hint-placeholder-val="{{ true }}"><button class="btn" onClick="{{ extend }}">Add 7 more days</button></sc-if>
+<sc-if value="{{ credit }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;font-size:14px;font-weight:700;color:#0D6B47">£607.50 kept as credit with Megasports Warehouse. Use it on any of their DealDrops.</p></sc-if>
+<sc-if value="{{ noCredit }}" hint-placeholder-val="{{ true }}"><button class="btn2" onClick="{{ keepCredit }}">Keep £607.50 as credit with Megasports</button></sc-if>
+<p class="sub" style="font-size:13.5px">Or do nothing: if it isn't collected by 5:30pm, the £607.50 goes back to the card you paid with, automatically.</p></div></sc-if>
+<sc-if value="{{ goods }}" hint-placeholder-val="{{ true }}"><div style="display:flex;flex-direction:column;gap:8px"><sc-if value="{{ canExtend }}" hint-placeholder-val="{{ true }}"><button onClick="{{ extend }}" style="display:flex;align-items:center;justify-content:center;background:#fff;color:#6A1FD6;border:none;padding:13px;border-radius:999px;font:inherit;font-size:16px;font-weight:700;cursor:pointer">Need more time? Add 7 days</button></sc-if>
+<sc-if value="{{ ext }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin:0;text-align:center;color:#fff;font-size:14px;font-weight:700">Extended to Tue 29 Dec. You can do this once.</p></sc-if></div></sc-if>
+<div style="background:rgba(255,255,255,.14);border-radius:16px;padding:14px;color:#fff;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.45">
+<p style="margin:0;font-weight:900;font-size:16px">How to collect</p>
+<p style="margin:0;color:#F1E8FF">At the counter, staff show the Frega Code. Tap <b>Scan to Collect</b> and scan it. Anything else you have to collect here comes up on the same scan. Only your account can collect this.</p>
+<sc-if value="{{ goodsLook }}" hint-placeholder-val="{{ true }}"><p style="margin:0;color:#F1E8FF">We'll remind you 2 days before and on the last day. Not collected in time? You get your money back automatically, to the card you paid with.</p>
+<p style="margin:0;color:#F1E8FF">Need a refund instead? Visit the shop, scan the Frega Code, and ask staff to refund.</p></sc-if>
+<sc-if value="{{ food }}" hint-placeholder-val="{{ false }}"><p style="margin:0;color:#F1E8FF"><b>Made fresh for you:</b> collect it today. If it isn't collected by 9:00pm, there's no refund. If Farina e Fuoco is closed or can't hand it over, you get your money back automatically.</p><p style="margin:0;color:#F1E8FF">We'll remind you 2 hours before closing time.</p></sc-if>
+</div>
+<div style="display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:4px">
+<a href="CustDrops.dc.html" style="color:#fff;font-size:15px;font-weight:700">See all your DealDrops</a>
+<a href="HomeRev.dc.html" style="display:flex;align-items:center;justify-content:center;gap:8px;background:#fff;color:#6A1FD6;padding:12px 26px;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none"><span aria-hidden="true" style="display:inline-block;flex:none;width:20px;height:20px;padding:1.4px;box-sizing:border-box;background:currentColor;-webkit-mask:url(./assets/574a71ad8b14f98f34966533a6a5a64a.svg) center/contain no-repeat content-box;mask:url(./assets/574a71ad8b14f98f34966533a6a5a64a.svg) center/contain no-repeat content-box"></span>Home</a>
+</div>
+<div style="margin-top:10px;padding-top:4px;display:flex;flex-direction:column;gap:8px"><a href="NotCollected.dc.html" style="color:#fff;font-size:13.5px;font-weight:700">If it isn't collected ›</a></div>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":375,"height":1060}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { mode: 'goods', ext: false, credit: false }; }
+renderVals() {
+const s = this.state, m = s.mode;
+const L = [['goods', '14 days to collect'], ['last', 'Last day reminder'], ['food', 'Food: today only']];
+const on = 'background:#fff;color:#6A1FD6;border:1.5px solid #fff', off = 'background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)';
+return {
+goods: m === 'goods', last: m === 'last', food: m === 'food', goodsLook: m !== 'food',
+ext: s.ext, canExtend: !s.ext && !s.credit, credit: s.credit, noCredit: !s.credit,
+collectBy: m === 'last' ? (s.ext ? 'Tue 29 Dec · extended once' : 'Today · 5:30pm') : (s.ext ? 'Tue 29 Dec · extended once' : '14 days · by Tue 22 Dec'),
+extend: () => this.setState({ ext: true, mode: m === 'last' ? 'goods' : m }),
+keepCredit: () => this.setState({ credit: true }),
+chips: L.map(([k, l]) => ({ label: l, on: String(k === m), style: 'font:inherit;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;cursor:pointer;' + (k === m ? on : off), pick: () => this.setState({ mode: k, ext: false, credit: false }) }))
+};
+}
+}
+</script>
+</body>
+</html>

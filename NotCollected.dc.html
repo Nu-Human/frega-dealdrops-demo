@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer: DealDrop not collected</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{max-width:440px;margin-left:auto!important;margin-right:auto!important}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+body{margin:0;font-family:'Lato',system-ui,sans-serif;color:#0B2545}
+a{color:#6A1FD6}a:hover{color:#4B12A0}
+.scr{width:100%;min-height:960px;box-sizing:border-box;background:#F5F6F6;display:flex;flex-direction:column;position:relative}
+.top{height:56px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 26.67px;font-size:15px;color:#4A5568}
+.bar{height:4px;background:#E3E6EA;margin:0 26.67px;border-radius:2px;flex:none}.bar i{display:block;height:4px;background:#7620E8;border-radius:2px}
+.h{font-size:26px;font-weight:900;margin:0;line-height:1.2}
+.sub{font-size:15px;color:#4A5568;margin:0;line-height:1.45}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#7620E8;color:#fff;padding:15px;border-radius:999px;font-size:17px;font-weight:700;text-decoration:none;border:none;font-family:inherit;cursor:pointer;width:100%;box-sizing:border-box}
+.btn:hover{color:#fff;background:#5E14C4}
+.btn2{display:flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid #7620E8;color:#6A1FD6;padding:13px;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none;background:#fff;font-family:inherit;cursor:pointer;width:100%;box-sizing:border-box}
+.card{background:#fff;border:1px solid #E3E6EA;border-radius:16px;padding:16px}
+.lbl{font-size:13px;color:#4A5568;margin:0 0 6px;font-weight:700;display:block}
+.step{width:38px;height:38px;border-radius:50%;border:1.5px solid #B48CF2;background:#fff;color:#6A1FD6;font:inherit;font-size:20px;font-weight:700;cursor:pointer}
+.ovl{position:absolute;inset:0;background:rgba(11,37,69,.55);display:flex;align-items:center;justify-content:center;padding:22px;z-index:5}
+.dlg{background:#fff;border-radius:20px;padding:22px 20px;width:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:12px}
+.tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+</style>
+</helmet>
+<div class="scr" style="background:#7620E8">
+<div class="top" style="color:#fff"><a href="CustDrops.dc.html" aria-label="Close" style="color:#fff"><span aria-hidden="true" style="display:inline-block;flex:none;width:24px;height:24px;padding:4.08px;box-sizing:border-box;background:currentColor;-webkit-mask:url(./assets/75a5c49e8c3f44adeee7afe9d9c0700a.svg) center/contain no-repeat content-box;mask:url(./assets/75a5c49e8c3f44adeee7afe9d9c0700a.svg) center/contain no-repeat content-box"></span></a><span style="font-weight:700">{{topTitle}}</span><span style="width:24px"></span></div>
+<div style="flex:1;padding:6px 26.67px 24px;display:flex;flex-direction:column;gap:14px">
+<div style="background:#fff;border-radius:20px;padding:22px 18px;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center">
+<span aria-hidden="true" style="font-size:52px;line-height:1">{{icon}}</span>
+<h1 style="margin:0;font-size:22px;font-weight:900;line-height:1.25">{{title}}</h1>
+<p class="sub" style="font-size:15.5px;color:#0B2545">{{body}}</p>
+<sc-if value="{{ refund }}" hint-placeholder-val="{{ true }}"><div style="background:#E8F6EF;color:#0D6B47;border-radius:12px;padding:10px 14px;font-size:15px;font-weight:900">{{amount}} back to your card</div><p class="sub" style="font-size:13px">Usually shows within 3 to 5 working days.</p></sc-if>
+</div>
+<sc-if value="{{ countNote }}" hint-placeholder-val="{{ true }}"><div style="background:rgba(255,255,255,.14);border-radius:16px;padding:14px;color:#F1E8FF;font-size:14px;line-height:1.45"><b style="color:#fff">Missed collections:</b> 2 in 90 days pauses buying DealDrops for 30 days. This is separate from FreeDrops.</div></sc-if>
+<sc-if value="{{ paused }}" hint-placeholder-val="{{ false }}"><div style="background:rgba(255,255,255,.14);border-radius:16px;padding:14px;color:#F1E8FF;font-size:14px;line-height:1.45">You can still browse and save DealDrops, and anything you have already paid for can still be collected. FreeDrops are not affected.</div></sc-if>
+<div style="display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:4px">
+<a href="PsdAll.dc.html" style="display:flex;align-items:center;justify-content:center;background:#fff;color:#6A1FD6;padding:14px 26px;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none;width:100%;box-sizing:border-box">See DealDrops near you</a>
+<a href="CustDrops.dc.html" style="color:#fff;font-size:15px;font-weight:700">See all your DealDrops</a>
+<a href="HomeRev.dc.html" style="display:flex;align-items:center;justify-content:center;gap:8px;color:#fff;font-size:15px;font-weight:700;text-decoration:none"><span aria-hidden="true" style="display:inline-block;flex:none;width:20px;height:20px;padding:1.4px;box-sizing:border-box;background:currentColor;-webkit-mask:url(./assets/574a71ad8b14f98f34966533a6a5a64a.svg) center/contain no-repeat content-box;mask:url(./assets/574a71ad8b14f98f34966533a6a5a64a.svg) center/contain no-repeat content-box"></span>Home</a>
+</div>
+
+<a href="Pass.dc.html" style="color:#fff;font-size:13.5px;font-weight:700">‹ Back to Ready to collect</a>
+</div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":375,"height":900}}'>
+class Component extends DCLogic {
+constructor(p) { super(p); this.state = { mode: 'refund' }; }
+renderVals() {
+const m = this.state.mode;
+const T = {
+refund: ['Not collected', '↩️', 'Refunded automatically', 'Your Strivora X9 wasn’t collected by Tue 22 Dec, so we’ve refunded you.', '£607.50'],
+food: ['Not collected', '🍕', 'Not collected today', 'Your Margherita pizza ×2 from Farina e Fuoco wasn’t collected by 9:00pm. It was made fresh for you, so there’s no refund, as agreed before you paid.', ''],
+biz: ['Sorry about that', '↩️', 'Farina e Fuoco couldn’t hand it over', 'They were closed or ran out, so you get your money back in full, automatically.', '£14.00'],
+paused: ['DealDrops paused', '⏸️', 'Buying DealDrops is paused until Fri 29 Jan', 'You’ve missed 2 collections in 90 days, so buying DealDrops is paused for 30 days.', '']
+}[m];
+const on = 'background:#fff;color:#6A1FD6;border:1.5px solid #fff', off = 'background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.6)';
+return {
+topTitle: T[0], icon: T[1], title: T[2], body: T[3], amount: T[4],
+refund: m === 'refund' || m === 'biz', countNote: m === 'refund' || m === 'food', paused: m === 'paused',
+chips: [['refund', 'Refunded'], ['food', 'Food not collected'], ['biz', 'Business couldn’t hand over'], ['paused', 'Paused after 2 misses']].map(([k, l]) => ({ label: l, on: String(k === m), style: 'font:inherit;font-size:13px;font-weight:700;padding:7px 12px;border-radius:999px;cursor:pointer;' + (k === m ? on : off), pick: () => this.setState({ mode: k }) }))
+};
+}
+}
+</script>
+</body>
+</html>

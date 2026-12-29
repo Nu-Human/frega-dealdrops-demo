@@ -1,0 +1,198 @@
+{
+  "artboards": [
+    {
+      "file": "DemoStart.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 375,
+      "h": 812,
+      "title": "Start: a demo of what is to come",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "HomeRev.dc.html",
+      "x": 455,
+      "y": 0,
+      "w": 375,
+      "h": 812,
+      "title": "Home",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "PsdAll.dc.html",
+      "x": 910,
+      "y": 0,
+      "w": 375,
+      "h": 812,
+      "title": "All DealDrops",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "PsdShop.dc.html",
+      "x": 1365,
+      "y": 0,
+      "w": 375,
+      "h": 812,
+      "title": "One category",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Detail.dc.html",
+      "x": 1820,
+      "y": 0,
+      "w": 375,
+      "h": 2161,
+      "title": "A DealDrop",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "BeforePay.dc.html",
+      "x": 2275,
+      "y": 0,
+      "w": 375,
+      "h": 900,
+      "title": "Before you pay",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Pass.dc.html",
+      "x": 2730,
+      "y": 0,
+      "w": 375,
+      "h": 1060,
+      "title": "Ready to collect",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "CustScan.dc.html",
+      "x": 0,
+      "y": 2281,
+      "w": 375,
+      "h": 812,
+      "title": "Scan to collect",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Collected.dc.html",
+      "x": 455,
+      "y": 2281,
+      "w": 375,
+      "h": 812,
+      "title": "Collected",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "CustOops.dc.html",
+      "x": 910,
+      "y": 2281,
+      "w": 375,
+      "h": 812,
+      "title": "Wrong code",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "NotCollected.dc.html",
+      "x": 1365,
+      "y": 2281,
+      "w": 375,
+      "h": 900,
+      "title": "Not collected",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "CustDrops.dc.html",
+      "x": 1820,
+      "y": 2281,
+      "w": 375,
+      "h": 861,
+      "title": "My Deals",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "BizMythos.dc.html",
+      "x": 2275,
+      "y": 2281,
+      "w": 375,
+      "h": 812,
+      "title": "Our Specials: Mythos Restaurant",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "BizFarina.dc.html",
+      "x": 2730,
+      "y": 2281,
+      "w": 375,
+      "h": 812,
+      "title": "Our Specials: Farina e Fuoco",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "BizLongName.dc.html",
+      "x": 0,
+      "y": 4562,
+      "w": 375,
+      "h": 812,
+      "title": "Our Specials: long name",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "BizNoSpecials.dc.html",
+      "x": 455,
+      "y": 4562,
+      "w": 375,
+      "h": 812,
+      "title": "Our Specials: none live",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "NotificationsFold.dc.html",
+      "x": 910,
+      "y": 4562,
+      "w": 375,
+      "h": 812,
+      "title": "Notifications",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "MainMenu.dc.html",
+      "x": 1365,
+      "y": 4562,
+      "w": 375,
+      "h": 812,
+      "title": "Menu",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "ComingLater.dc.html",
+      "x": 1820,
+      "y": 4562,
+      "w": 375,
+      "h": 812,
+      "title": "Coming later",
+      "expand": "fill",
+      "is_interactive": true
+    }
+  ],
+  "launch": {
+    "view": "focused",
+    "file": "DemoStart.dc.html"
+  }
+}

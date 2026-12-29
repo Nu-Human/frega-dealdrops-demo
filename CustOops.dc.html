@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer: wrong code popup</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{max-width:440px;margin-left:auto!important;margin-right:auto!important}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+body{margin:0;font-family:'Lato',system-ui,sans-serif;color:#0B2545}
+a{color:#6A1FD6}a:hover{color:#4B12A0}
+.scr{width:100%;min-height:812px;box-sizing:border-box;background:#F5F6F6;display:flex;flex-direction:column;position:relative}
+.top{height:56px;flex:none;display:flex;align-items:center;justify-content:space-between;padding:0 26.67px;font-size:15px;color:#4A5568}
+.bar{height:4px;background:#E3E6EA;margin:0 26.67px;border-radius:2px;flex:none}.bar i{display:block;height:4px;background:#7620E8;border-radius:2px}
+.h{font-size:26px;font-weight:900;margin:0;line-height:1.2}
+.sub{font-size:15px;color:#4A5568;margin:0;line-height:1.45}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#7620E8;color:#fff;padding:15px;border-radius:999px;font-size:17px;font-weight:700;text-decoration:none;border:none;font-family:inherit;cursor:pointer;width:100%;box-sizing:border-box}
+.btn:hover{color:#fff;background:#5E14C4}
+.btn2{display:flex;align-items:center;justify-content:center;gap:8px;border:1.5px solid #7620E8;color:#6A1FD6;padding:13px;border-radius:999px;font-size:16px;font-weight:700;text-decoration:none;background:#fff;font-family:inherit;cursor:pointer;width:100%;box-sizing:border-box}
+.card{background:#fff;border:1px solid #E3E6EA;border-radius:16px;padding:16px}
+.lbl{font-size:13px;color:#4A5568;margin:0 0 6px;font-weight:700;display:block}
+.step{width:38px;height:38px;border-radius:50%;border:1.5px solid #B48CF2;background:#fff;color:#6A1FD6;font:inherit;font-size:20px;font-weight:700;cursor:pointer}
+.ovl{position:absolute;inset:0;background:rgba(11,37,69,.55);display:flex;align-items:center;justify-content:center;padding:22px;z-index:5}
+.dlg{background:#fff;border-radius:20px;padding:22px 20px;width:100%;box-sizing:border-box;display:flex;flex-direction:column;gap:12px}
+.tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;white-space:nowrap}
+</style>
+</helmet>
+<div class="scr" style="background:#14171C;height:812px;overflow:hidden">
+<div class="top" style="color:#fff"><a href="Pass.dc.html" aria-label="Close" style="color:#fff"><span aria-hidden="true" style="display:inline-block;flex:none;width:24px;height:24px;padding:4.08px;box-sizing:border-box;background:currentColor;-webkit-mask:url(./assets/75a5c49e8c3f44adeee7afe9d9c0700a.svg) center/contain no-repeat content-box;mask:url(./assets/75a5c49e8c3f44adeee7afe9d9c0700a.svg) center/contain no-repeat content-box"></span></a><span style="font-weight:700">Scan to Collect</span><span style="width:24px"></span></div>
+<div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:0 26.67px">
+<a href="CustScan.dc.html" aria-label="Scan area" style="position:relative;width:250px;height:250px;display:block"><div style="position:absolute;width:40px;height:40px;border-color:#fff;border-style:solid;top:0;left:0;border-width:4px 0 0 4px;border-radius:12px 0 0 0"></div><div style="position:absolute;width:40px;height:40px;border-color:#fff;border-style:solid;top:0;right:0;border-width:4px 4px 0 0;border-radius:0 12px 0 0"></div><div style="position:absolute;width:40px;height:40px;border-color:#fff;border-style:solid;bottom:0;left:0;border-width:0 0 4px 4px;border-radius:0 0 0 12px"></div><div style="position:absolute;width:40px;height:40px;border-color:#fff;border-style:solid;bottom:0;right:0;border-width:0 4px 4px 0;border-radius:0 0 12px 0"></div><div style="position:absolute;left:12px;right:12px;top:50%;height:2px;background:#E8296F"></div></a>
+<p style="margin:0;color:#D5DAE1;font-size:16px;text-align:center;line-height:1.45">Point your camera at the code on the shop's screen</p></div>
+<div style="height:40px"></div><div class="ovl"><div role="alertdialog" aria-labelledby="oo" class="dlg" style="align-items:center;text-align:center">
+<div style="width:56px;height:56px;border-radius:50%;background:#E82976;color:#fff;display:flex;align-items:center;justify-content:center;flex:none"><span aria-hidden="true" style="display:inline-block;flex:none;width:30px;height:30px;padding:4.2px;box-sizing:border-box;background:#fff;-webkit-mask:url(./assets/d8517165ce2796beddd07fa5e032d41e.svg) center/contain no-repeat content-box;mask:url(./assets/d8517165ce2796beddd07fa5e032d41e.svg) center/contain no-repeat content-box"></span></div>
+<h1 id="oo" style="margin:0;font-size:26px;font-weight:900">Oops!</h1>
+<p style="margin:0;font-size:17px;font-weight:700">Looks like the wrong Deal.</p>
+<p class="sub">Please check you've got the right business and the right DealDrop.</p>
+<a class="btn" href="CustScan.dc.html">Try again</a><a class="btn2" href="Pass.dc.html">Back to my DealDrop</a>
+</div></div></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":375,"height":812}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

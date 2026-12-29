@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mythos Restaurant · Our Specials</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{max-width:440px;margin-left:auto!important;margin-right:auto!important}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+body{margin:0;font-family:'Lato',system-ui,sans-serif;color:#000}
+a{color:#1A38B9}a:hover{color:#0F2580}
+.ic{display:inline-block;flex:none;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.px{padding-left:26.67px;padding-right:26.67px}
+.hs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tile{flex:none;width:78px;height:78px;box-sizing:border-box;border-radius:8px;background:#E6E6E6;display:grid;grid-template-rows:36px 16px;row-gap:7px;justify-items:center;align-content:center;font-size:12.7px;line-height:16px;white-space:nowrap;color:#444;border:none;font-family:inherit;cursor:pointer;text-decoration:none;padding:0}.tile>.ic{align-self:center}.tile>span:last-child{align-self:start}
+.fld{width:100%;box-sizing:border-box;min-width:0;height:30px;border:1px solid #717171;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:6.67px;padding:0 4px;font-size:13.33px;line-height:1;white-space:nowrap;background:#fff;font-family:inherit;color:#000;cursor:pointer}
+.circ{width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;border:none;cursor:pointer;padding:0}
+.navl{display:grid;grid-template-rows:24px auto;row-gap:5px;justify-items:center;font-size:11px;line-height:14px;color:#000;text-decoration:none;width:60px}.navl>.ic{align-self:center}
+.pill{flex:1;height:45px;border-radius:999px;border:none;font-family:inherit;font-size:16px;font-weight:700;color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none}
+</style>
+<style>
+.i-bars{-webkit-mask-image:url(./assets/8753dc0d183f7c04229f92e30f0e5ab8.png);mask-image:url(./assets/8753dc0d183f7c04229f92e30f0e5ab8.png)}
+.i-home{-webkit-mask-image:url(./assets/d970e9c3b33614c8770ac6f0da5bf8cd.png);mask-image:url(./assets/d970e9c3b33614c8770ac6f0da5bf8cd.png)}
+.i-video{-webkit-mask-image:url(./assets/cbbbd0d897a98839b369e6095d34c993.png);mask-image:url(./assets/cbbbd0d897a98839b369e6095d34c993.png)}
+.i-cog{-webkit-mask-image:url(./assets/c48a79fa068445b14c6b6d86522da1db.png);mask-image:url(./assets/c48a79fa068445b14c6b6d86522da1db.png)}
+.i-info{-webkit-mask-image:url(./assets/679c195280cf90d77b8951985f27bdb9.png);mask-image:url(./assets/679c195280cf90d77b8951985f27bdb9.png)}
+.i-qr{-webkit-mask-image:url(./assets/57cba8f99089d02ca236ff14aa4c2375.png);mask-image:url(./assets/57cba8f99089d02ca236ff14aa4c2375.png)}
+.i-share{-webkit-mask-image:url(./assets/d3ee740d5edc61b9b234087df2dd0add.svg);mask-image:url(./assets/d3ee740d5edc61b9b234087df2dd0add.svg)}
+.i-chat{-webkit-mask-image:url(./assets/9d682525d6803b6dccc2e4665fd3f79d.svg);mask-image:url(./assets/9d682525d6803b6dccc2e4665fd3f79d.svg)}
+.i-pa{-webkit-mask-image:url(./assets/0e17d266af1fb1b0ce871e8dae738d7c.png);mask-image:url(./assets/0e17d266af1fb1b0ce871e8dae738d7c.png)}
+.i-cri{-webkit-mask-image:url(./assets/3502840c3c5815050d6433daf99f5029.png);mask-image:url(./assets/3502840c3c5815050d6433daf99f5029.png)}
+.i-games{-webkit-mask-image:url(./assets/37348e25a224696f7a0dab91b2f12341.png);mask-image:url(./assets/37348e25a224696f7a0dab91b2f12341.png)}
+.i-star{-webkit-mask-image:url(./assets/7bb569dc50d9875f6c47898c7c82bdd2.png);mask-image:url(./assets/7bb569dc50d9875f6c47898c7c82bdd2.png)}
+.i-check{-webkit-mask-image:url(./assets/34d304734c76c5efe04190d86fa97a12.png);mask-image:url(./assets/34d304734c76c5efe04190d86fa97a12.png)}
+.i-coins{-webkit-mask-image:url(./assets/0c6014fb3e093b6d5c1d891a185c8982.png);mask-image:url(./assets/0c6014fb3e093b6d5c1d891a185c8982.png)}
+.i-bag{-webkit-mask-image:url(./assets/0e744833e062b4ee38f70f56e84d8fe1.png);mask-image:url(./assets/0e744833e062b4ee38f70f56e84d8fe1.png)}
+.i-utensils{-webkit-mask-image:url(./assets/9379a0f65fb3e858d7f5b8850c62e083.png);mask-image:url(./assets/9379a0f65fb3e858d7f5b8850c62e083.png)}
+.i-bed{-webkit-mask-image:url(./assets/54455673dc9e7476d0f2984922fb151e.png);mask-image:url(./assets/54455673dc9e7476d0f2984922fb151e.png)}
+.i-ticket{-webkit-mask-image:url(./assets/ed4899287486ddead49393e5c54d1128.png);mask-image:url(./assets/ed4899287486ddead49393e5c54d1128.png)}
+.i-search{-webkit-mask-image:url(./assets/a56e61cb68e28425fd218e5a717a0269.png);mask-image:url(./assets/a56e61cb68e28425fd218e5a717a0269.png)}
+.i-filter{-webkit-mask-image:url(./assets/66b875f5c1bf604b66a9a1b095168a49.png);mask-image:url(./assets/66b875f5c1bf604b66a9a1b095168a49.png)}
+.i-sort{-webkit-mask-image:url(./assets/565a59fe07060b7a014a26f289b4bae1.png);mask-image:url(./assets/565a59fe07060b7a014a26f289b4bae1.png)}
+.i-heart{-webkit-mask-image:url(./assets/e0f123562230e09eaeec99c293f674e0.png);mask-image:url(./assets/e0f123562230e09eaeec99c293f674e0.png)}
+.i-pin{-webkit-mask-image:url(./assets/254acde142672ba143f8ddf17a0522ef.png);mask-image:url(./assets/254acde142672ba143f8ddf17a0522ef.png)}
+</style>
+</helmet>
+<div style="width:100%;height:100vh;min-height:600px;box-sizing:border-box;background:#fff;display:flex;flex-direction:column">
+<div style="flex:1;overflow-y:auto;min-height:0"><div style="display:flex;align-items:center;justify-content:space-between;padding:14px 17px 0 18px">
+<a href="MainMenu.dc.html" aria-label="Menu"><span class="ic i-bars" aria-hidden="true" style="width:21px;height:18px;background:#000;"></span></a>
+<span style="width:21px"></span>
+<span aria-label="Signed in as Henry" style="width:28px;height:28px;border-radius:50%;background:#9F62A4;color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center">H</span>
+</div><div class="px" style="display:flex;align-items:flex-end;justify-content:center;position:relative;margin-top:-22px;padding-bottom:10px">
+<img src="./assets/620c79cc55c91943827d6774d7932c36.png" alt="DealDrops" style="width:128px;height:auto">
+<div style="position:absolute;right:26.67px;bottom:12px"><a href="PsdShop.dc.html" style="font-size:12.7px">View All</a></div></div><div class="px" style="display:flex;align-items:center;gap:12px;margin-top:2px"><a href="HomeRev.dc.html" aria-label="Back" style="flex:none;margin-left:-6px;width:22px;height:40px;display:flex;align-items:center;justify-content:center;color:#000;text-decoration:none;font-size:30px;line-height:1">‹</a><img src="./assets/bbcff9afd0282571b20ff9140472fb17.jpg" alt="" style="flex:none;width:52px;height:52px;border-radius:50%;object-fit:cover;display:block"><div style="min-width:0"><h1 onClick="{{ toggleName }}" title="Mythos Restaurant" style="margin:0;font-size:24px;line-height:1.15;font-weight:900;cursor:pointer;{{ nameStyle }}">Mythos Restaurant</h1><p style="margin:3px 0 0;font-size:14px;color:#515151">Restaurant · 0.6km away</p></div></div><p class="px" style="margin:14px 0 0;font-size:16px;font-weight:700">Our Specials <span style="font-weight:400;color:#515151">· no live DealDrops</span></p><div class="px" style="margin:14px 0 24px"><div style="border-radius:16px;background:#F4F5F7;padding:18px 16px 16px;text-align:center"><span aria-hidden="true" style="display:inline-flex;width:54px;height:54px;border-radius:50%;background:#fff;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.08)"><span class="ic i-chat" style="width:26px;height:24px;background:#FF700D;"></span></span><p style="margin:12px 0 0;font-size:19px;font-weight:900;line-height:1.25">Mythos has no specials right now</p><p style="margin:6px 0 0;font-size:15px;line-height:1.45;color:#515151">Looking for something? Send them a message and ask if they have it.</p></div><sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}"><p style="margin:16px 0 8px;font-size:14px;font-weight:700">Quick questions</p><div style="display:flex;flex-wrap:wrap;gap:6px"><sc-for list="{{ chips }}" as="q" hint-placeholder-count="3"><button onClick="{{ q.tap }}" style="height:32px;padding:0 12px;border-radius:999px;border:1px solid #D9DBDE;background:#fff;font:inherit;font-size:13.5px;color:#000;cursor:pointer">{{ q.text }}</button></sc-for></div><p style="margin:14px 0 6px;font-size:14px;font-weight:700">Your message to Mythos</p><textarea rows="3" value="{{ msg }}" onInput="{{ setMsg }}" placeholder="Hi, do you have…" aria-label="Your message to Mythos" style="display:block;width:100%;box-sizing:border-box;border:1px solid #717171;border-radius:12px;padding:10px 12px;font:inherit;font-size:15.5px;line-height:1.4;resize:none;background:#fff;color:#000"></textarea><button onClick="{{ send }}" style="display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:48px;margin-top:12px;border:none;border-radius:999px;font:inherit;font-size:16.5px;font-weight:700;cursor:pointer;{{ sendStyle }}"><span class="ic i-chat" aria-hidden="true" style="width:20px;height:18px;background:currentColor;"></span>Send in FregaChat</button><p style="margin:8px 0 0;font-size:12.5px;line-height:1.4;color:#7A7A7A;text-align:center">Mythos replies in FregaChat. Your phone number and email aren’t shared.</p></sc-if><sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}"><div role="status" style="margin-top:16px;border-radius:14px;background:#E8F7EE;padding:14px 16px"><p style="margin:0;font-size:16px;font-weight:900;color:#0B7A4B">Sent to Mythos in FregaChat</p><p style="margin:6px 0 0;font-size:14.5px;line-height:1.45;color:#1F1F1F">“{{ sentText }}”</p><p style="margin:8px 0 0;font-size:14px;line-height:1.4;color:#515151">Their reply will appear in your chats.</p><div style="display:flex;gap:8px;margin-top:12px"><a href="ComingLater.dc.html" class="pill" style="background:#FF700D;height:42px;font-size:15px">Open FregaChat</a><button onClick="{{ again }}" class="pill" style="background:#fff;color:#000;border:1px solid #9A9A9A;height:42px;font-size:15px;cursor:pointer">Ask something else</button></div></div></sc-if><div style="margin-top:28px;padding:8px;border:1.5px dashed #B9BEC7;border-radius:10px"><p style="margin:0 0 6px;font-size:11.5px;font-weight:700;color:#7A7A7A">Design preview: tap a category to see its quick questions (not part of the real page)</p><div style="display:flex;flex-wrap:wrap;gap:5px"><sc-for list="{{ pv }}" as="p" hint-placeholder-count="8"><button onClick="{{ p.tap }}" style="height:26px;padding:0 9px;border-radius:999px;font:inherit;font-size:12px;font-weight:700;cursor:pointer;{{ p.style }}">{{ p.label }}</button></sc-for></div></div></div></div>
+<div style="position:sticky;bottom:0;z-index:4;background:#fff"><sc-if value="{{ toastOn }}" hint-placeholder-val="{{ false }}"><div role="status" style="position:absolute;left:16px;right:16px;bottom:calc(100% + 12px);background:#1F1F1F;color:#fff;border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:6;font-family:Lato,system-ui,sans-serif;text-align:left"><span class="ic i-heart" aria-hidden="true" style="flex:none;width:22px;height:20px;background:{{toastHeart}};"></span><div style="flex:1;min-width:0"><p style="margin:0;font-size:15px;font-weight:700;line-height:1.25">{{toastTitle}}</p><sc-if value="{{ toastSaved }}" hint-placeholder-val="{{ true }}"><p style="margin:2px 0 0;font-size:13px;line-height:1.35;color:#D6D6D6">We'll remind you before it ends.</p></sc-if></div><sc-if value="{{ toastSaved }}" hint-placeholder-val="{{ true }}"><a href="CustDrops.dc.html" style="flex:none;color:#FFB3C3;font-size:14px;font-weight:700">View</a></sc-if></div></sc-if><span aria-hidden="true" style="position:absolute;left:0;right:0;top:-14px;height:14px;background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,.14));pointer-events:none"></span><nav aria-label="Main" style="background:#fff;padding:12px 8px 8px;display:flex;justify-content:space-around;align-items:flex-start;flex:none">
+<a class="navl" href="HomeRev.dc.html"><span class="ic i-home" aria-hidden="true" style="width:24px;height:21px;background:#000;"></span><span>Home</span></a><a class="navl" href="ComingLater.dc.html"><span class="ic i-video" aria-hidden="true" style="width:27px;height:18px;background:#7A7A7A;"></span><span>Help</span></a><a class="navl" href="ComingLater.dc.html"><span class="ic i-cog" aria-hidden="true" style="width:23px;height:23px;background:#7A7A7A;"></span><span>Settings</span></a><a class="navl" href="ComingLater.dc.html"><span class="ic i-info" aria-hidden="true" style="width:23px;height:23px;background:#7A7A7A;"></span><span>Info</span></a>
+</nav>
+<div style="background:#fff;padding:6px 0 8px;display:flex;justify-content:center;flex:none" aria-hidden="true"><span style="width:133px;height:5px;border-radius:3px;background:#000"></span></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":375,"height":812}}'>
+// Quick questions by kind of business. Order: the business's own questions (Phase 2), then its sub-category set, then its category set, then 'Any other business'.
+// Phase 2: a business can replace these with its own three questions.
+const QUESTIONS = {
+  // Layer 1: one set per top-level category (covers every business)
+  'Active Life': ['Can I book a session or class this week?', 'Do you offer a free trial?', 'What are your membership prices?'],
+  'Arts & Entertainment': ['What’s on this week?', 'Are there tickets left for: ', 'Do you offer group or family tickets?'],
+  'Automotive': ['Can you fit my car in this week?', 'Could you quote for this job: ', 'Do you have a courtesy car?'],
+  'Event Planning & Services': ['Are you free on this date: ', 'Could you send me a quote?', 'What packages do you offer?'],
+  'Financial Services': ['Can I book an appointment?', 'Do you offer a free first consultation?', 'Can you help me with: '],
+  'Food': ['Do you have this today: ', 'Can I order for collection?', 'Any offers this week?'],
+  'Health & Medical': ['Any appointments this week?', 'Are you taking new patients?', 'How much is: '],
+  'Home Services': ['Can you come out this week?', 'Do you give free quotes?', 'Do you take emergency call-outs?'],
+  'Hotels & Travel': ['Do you have a room for these dates: ', 'What’s your best rate for: ', 'Is breakfast included?'],
+  'Local Services': ['How much would it cost to: ', 'Can you do it while I wait?', 'When could it be ready?'],
+  'Mass Media': ['Can I advertise with you?', 'Who do I contact about a story?', 'Do you have a media pack?'],
+  'Nightlife': ['Can I book a table for a group?', 'What’s on this weekend?', 'Any drinks offers tonight?'],
+  'Personal Services': ['Any appointments this week?', 'Any cancellations today?', 'How much is: '],
+  'Pets': ['Can you fit my pet in this week?', 'Do you have this in stock: ', 'How much is: '],
+  'Professional Services': ['Can we arrange a call?', 'Do you offer a free first consultation?', 'Could you quote for: '],
+  'Public Services & Government': ['What are your opening hours?', 'Can I book an appointment?', 'Who do I speak to about: '],
+  'Religious Organisations': ['What time are your services?', 'Any events coming up?', 'Can I speak to someone about: '],
+  'Restaurants': ['Do you have a table for 2 tonight?', 'Any lunch deals this week?', 'Do you do takeaway?'],
+  'Shopping': ['Do you have this in stock: ', 'Do you have it in my size?', 'Is anything in the sale?'],
+  // Layer 2 examples: a sub-category set is used instead of its category's set where one exists
+  'Food › Butchers': ['Do you have this today: ', 'Can I order for the weekend?', 'Do you do meat boxes or bundles?'],
+  'Pets › Veterinarians': ['Can you see my pet this week?', 'Are you taking new patients?', 'Do you have an emergency number?'],
+  'Shopping › Bookshops': ['Do you have this book in stock: ', 'Can you order a book in for me?', 'Do you sell second-hand books?'],
+  // Fallback when nothing else matches
+  'Any other business': ['Are you planning any specials soon?', 'Are you open today?', 'Do you have this: ']
+};
+class Component extends DCLogic {
+
+  componentDidMount() { this.t = setInterval(() => this.setState({ now: Date.now() }), 1000); }
+  componentWillUnmount() { clearInterval(this.t); }
+  timer(key, startSecs) {
+    if (!this.start) this.start = Date.now();
+    const left = Math.max(0, startSecs - Math.floor((Date.now() - this.start) / 1000));
+    const h = Math.floor(left / 3600), m = Math.floor(left % 3600 / 60), s = left % 60;
+    const pct = Math.round(left / 21600 * 100), col = left >= 14400 ? '#5BC800' : left >= 9000 ? '#FFD400' : left >= 3600 ? '#FFAA00' : '#FF1A1A';
+    return { [key + 'time']: h + ':' + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'), [key + 'barStyle']: 'width:' + pct + '%;background:' + col };
+  }
+  toastVals() {
+    const t = this.state && this.state.toast;
+    return { toastOn: !!t, toastSaved: t === 'on', toastTitle: t === 'on' ? 'Saved to Favourites' : 'Removed from Favourites', toastHeart: t === 'on' ? '#FF4D6D' : '#9A9A9A' };
+  }
+  fav(key) {
+    const on = !!(this.state && this.state[key]);
+    return { [key + 'fav']: () => { this.setState({ [key]: !on, toast: on ? 'off' : 'on' }); clearTimeout(this.tt); this.tt = setTimeout(() => this.setState({ toast: null }), 3000); }, [key + 'favOn']: String(on), [key + 'heart']: on ? '#FF4D6D' : '#fff' };
+  }
+  renderVals() { const st = this.state || {}, full = !!st.fullName, msg = st.msg || '', ok = msg.trim().length > 0;
+    const cat = st.cat || 'Restaurants', Q = QUESTIONS[cat];
+    return { ...this.toastVals(), toggleName: () => this.setState({ fullName: !full }), nameStyle: full ? '' : 'display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden',
+      chips: Q.map((t) => ({ text: t.trim().replace(/:$/, '…'), tap: () => this.setState({ msg: t }) })),
+      pv: Object.keys(QUESTIONS).map((k) => ({ label: k, tap: () => this.setState({ cat: k, msg: '' }), style: k === cat ? 'background:#1F1F3D;border:1.33px solid #1F1F3D;color:#fff' : 'background:#fff;border:1.33px solid #D9DBDE;color:#000' })), msg, setMsg: (e) => this.setState({ msg: e && e.target ? e.target.value : '' }),
+      sendStyle: ok ? 'background:#FF700D;color:#fff' : 'background:#E3E6EA;color:#9A9A9A', send: () => { if (ok) this.setState({ sent: true, sentText: msg.trim() }); },
+      sent: !!st.sent, notSent: !st.sent, sentText: st.sentText || '', again: () => this.setState({ sent: false, msg: '' }) };
+  }
+
+}
+</script>
+</body>
+</html>

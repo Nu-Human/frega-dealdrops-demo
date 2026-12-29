@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Customer: DealDrop detail with quantity and checkout</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>body{max-width:440px;margin-left:auto!important;margin-right:auto!important}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&amp;display=swap">
+<style>*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+body{margin:0;font-family:'Lato',system-ui,sans-serif;color:#000}
+a{color:#1A38B9}a:hover{color:#0F2580}
+.ic{display:inline-block;flex:none;-webkit-mask-size:contain;mask-size:contain;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.px{padding-left:26.67px;padding-right:26.67px}
+.hs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tile{flex:none;width:78px;height:78px;box-sizing:border-box;border-radius:8px;background:#E6E6E6;display:grid;grid-template-rows:36px 16px;row-gap:7px;justify-items:center;align-content:center;font-size:12.7px;line-height:16px;white-space:nowrap;color:#444;border:none;font-family:inherit;cursor:pointer;text-decoration:none;padding:0}.tile>.ic{align-self:center}.tile>span:last-child{align-self:start}
+.fld{width:100%;box-sizing:border-box;min-width:0;height:30px;border:1px solid #717171;border-radius:8px;display:flex;align-items:center;justify-content:center;gap:6.67px;padding:0 4px;font-size:13.33px;line-height:1;white-space:nowrap;background:#fff;font-family:inherit;color:#000;cursor:pointer}
+.circ{width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;border:none;cursor:pointer;padding:0}
+.navl{display:grid;grid-template-rows:24px auto;row-gap:5px;justify-items:center;font-size:11px;line-height:14px;color:#000;text-decoration:none;width:60px}.navl>.ic{align-self:center}
+.pill{flex:1;height:45px;border-radius:999px;border:none;font-family:inherit;font-size:16px;font-weight:700;color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none}
+</style>
+<style>
+.i-bars{-webkit-mask-image:url(./assets/8753dc0d183f7c04229f92e30f0e5ab8.png);mask-image:url(./assets/8753dc0d183f7c04229f92e30f0e5ab8.png)}
+.i-home{-webkit-mask-image:url(./assets/d970e9c3b33614c8770ac6f0da5bf8cd.png);mask-image:url(./assets/d970e9c3b33614c8770ac6f0da5bf8cd.png)}
+.i-video{-webkit-mask-image:url(./assets/cbbbd0d897a98839b369e6095d34c993.png);mask-image:url(./assets/cbbbd0d897a98839b369e6095d34c993.png)}
+.i-cog{-webkit-mask-image:url(./assets/c48a79fa068445b14c6b6d86522da1db.png);mask-image:url(./assets/c48a79fa068445b14c6b6d86522da1db.png)}
+.i-info{-webkit-mask-image:url(./assets/679c195280cf90d77b8951985f27bdb9.png);mask-image:url(./assets/679c195280cf90d77b8951985f27bdb9.png)}
+.i-qr{-webkit-mask-image:url(./assets/57cba8f99089d02ca236ff14aa4c2375.png);mask-image:url(./assets/57cba8f99089d02ca236ff14aa4c2375.png)}
+.i-share{-webkit-mask-image:url(./assets/d3ee740d5edc61b9b234087df2dd0add.svg);mask-image:url(./assets/d3ee740d5edc61b9b234087df2dd0add.svg)}
+.i-chat{-webkit-mask-image:url(./assets/9d682525d6803b6dccc2e4665fd3f79d.svg);mask-image:url(./assets/9d682525d6803b6dccc2e4665fd3f79d.svg)}
+.i-pa{-webkit-mask-image:url(./assets/0e17d266af1fb1b0ce871e8dae738d7c.png);mask-image:url(./assets/0e17d266af1fb1b0ce871e8dae738d7c.png)}
+.i-cri{-webkit-mask-image:url(./assets/3502840c3c5815050d6433daf99f5029.png);mask-image:url(./assets/3502840c3c5815050d6433daf99f5029.png)}
+.i-games{-webkit-mask-image:url(./assets/37348e25a224696f7a0dab91b2f12341.png);mask-image:url(./assets/37348e25a224696f7a0dab91b2f12341.png)}
+.i-star{-webkit-mask-image:url(./assets/7bb569dc50d9875f6c47898c7c82bdd2.png);mask-image:url(./assets/7bb569dc50d9875f6c47898c7c82bdd2.png)}
+.i-check{-webkit-mask-image:url(./assets/34d304734c76c5efe04190d86fa97a12.png);mask-image:url(./assets/34d304734c76c5efe04190d86fa97a12.png)}
+.i-coins{-webkit-mask-image:url(./assets/0c6014fb3e093b6d5c1d891a185c8982.png);mask-image:url(./assets/0c6014fb3e093b6d5c1d891a185c8982.png)}
+.i-bag{-webkit-mask-image:url(./assets/0e744833e062b4ee38f70f56e84d8fe1.png);mask-image:url(./assets/0e744833e062b4ee38f70f56e84d8fe1.png)}
+.i-utensils{-webkit-mask-image:url(./assets/9379a0f65fb3e858d7f5b8850c62e083.png);mask-image:url(./assets/9379a0f65fb3e858d7f5b8850c62e083.png)}
+.i-bed{-webkit-mask-image:url(./assets/54455673dc9e7476d0f2984922fb151e.png);mask-image:url(./assets/54455673dc9e7476d0f2984922fb151e.png)}
+.i-ticket{-webkit-mask-image:url(./assets/ed4899287486ddead49393e5c54d1128.png);mask-image:url(./assets/ed4899287486ddead49393e5c54d1128.png)}
+.i-search{-webkit-mask-image:url(./assets/a56e61cb68e28425fd218e5a717a0269.png);mask-image:url(./assets/a56e61cb68e28425fd218e5a717a0269.png)}
+.i-filter{-webkit-mask-image:url(./assets/66b875f5c1bf604b66a9a1b095168a49.png);mask-image:url(./assets/66b875f5c1bf604b66a9a1b095168a49.png)}
+.i-sort{-webkit-mask-image:url(./assets/565a59fe07060b7a014a26f289b4bae1.png);mask-image:url(./assets/565a59fe07060b7a014a26f289b4bae1.png)}
+.i-heart{-webkit-mask-image:url(./assets/e0f123562230e09eaeec99c293f674e0.png);mask-image:url(./assets/e0f123562230e09eaeec99c293f674e0.png)}
+.i-pin{-webkit-mask-image:url(./assets/254acde142672ba143f8ddf17a0522ef.png);mask-image:url(./assets/254acde142672ba143f8ddf17a0522ef.png)}
+</style>
+</helmet>
+<div style="width:100%;min-height:2161px;box-sizing:border-box;background:#fff;display:flex;flex-direction:column">
+<div style="display:flex;align-items:center;justify-content:space-between;padding:14px 17px 0 18px">
+<a href="MainMenu.dc.html" aria-label="Menu"><span class="ic i-bars" aria-hidden="true" style="width:21px;height:18px;background:#000;"></span></a>
+<span style="width:21px"></span>
+<span aria-label="Signed in as Henry" style="width:28px;height:28px;border-radius:50%;background:#9F62A4;color:#fff;font-size:16px;display:flex;align-items:center;justify-content:center">H</span>
+</div><div class="px" style="display:flex;align-items:flex-end;justify-content:center;position:relative;margin-top:-22px;padding-bottom:10px">
+<img src="./assets/620c79cc55c91943827d6774d7932c36.png" alt="DealDrops" style="width:128px;height:auto">
+<div style="position:absolute;right:26.67px;bottom:12px"><a href="PsdAll.dc.html" style="font-size:12.7px">View All</a></div></div><div class="px" style="flex:1;margin-top:4px;padding-bottom:20px"><div style="position:relative;margin:0 -26.67px;overflow:hidden;aspect-ratio:3/2;background:#ddd">
+<img src="./assets/569d509286523969456333039032156f.jpg" alt="Strivora X9" style="width:100%;height:100%;object-fit:cover;display:block">
+<div style="position:absolute;left:7px;top:7px;display:flex;gap:7px"><button class="circ" onClick="{{ afav }}" aria-label="Save" aria-pressed="{{afavOn}}"><span class="ic i-heart" aria-hidden="true" style="width:20px;height:18px;background:{{aheart}};"></span></button><button class="circ" onClick="{{ shOpenIt }}" aria-label="Share this DealDrop"><span class="ic i-share" aria-hidden="true" style="width:22px;height:19px;background:#fff;"></span></button></div>
+<span aria-hidden="true" style="position:absolute;left:50%;bottom:9px;transform:translateX(-50%);background:rgba(0,0,0,.35);border-radius:999px;padding:3px 5px;display:flex;gap:3px"><i style="width:6px;height:6px;border-radius:50%;background:#fff"></i><i style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.5)"></i><i style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.5)"></i><i style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.5)"></i><i style="width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.5)"></i></span>
+</div>
+<div style="display:flex;align-items:center;gap:12px;margin-top:16px">
+<p style="margin:0;font-size:14px;line-height:1.1;flex:none">Offer ends in<br><b style="color:#FF0000;font-size:14px">{{atime}}</b></p>
+<div style="flex:1;height:31px;border-radius:999px;background:#fff;border:1px solid #9A9A9A;box-sizing:border-box;display:flex;align-items:center;padding:0 8px">
+<div style="flex:1;height:15px;border-radius:999px;border:1px solid #9A9A9A;overflow:hidden;background:#fff"><div style="height:100%;border-radius:999px;{{abarStyle}}"></div></div></div></div>
+<p style="margin:14px 0 4px;font-size:14px">Megasports Warehouse</p>
+<h1 style="margin:0;font-size:16px;font-weight:900;line-height:1.2">Strivora X9, Fiber-reinforced polymer, available in 43 or 47 mm</h1>
+<div style="display:flex;align-items:center;justify-content:space-between;margin-top:7px">
+<p style="margin:0;font-size:18.3px"><s style="color:#7D7D7D">£810.00</s>&nbsp; <b style="color:#4DA300">£607.50</b> <span style="font-size:13px;font-weight:700;background:#FFEB00;color:#000;padding:3px 8px;border-radius:999px;vertical-align:3px">25% off</span></p>
+<a href="ComingLater.dc.html" style="display:flex;align-items:center;gap:6px;color:#000;text-decoration:none;font-size:16px">1.2km<span class="ic i-pin" aria-hidden="true" style="width:18px;height:24px;background:#FF0000;"></span></a></div>
+<div style="display:flex;align-items:center;gap:12px;margin-top:20px">
+<div style="position:relative;width:98px;height:98px;flex:none"><img src="./assets/f5bec145948efed6f4d7110180cd25bd.png" alt="" style="position:absolute;left:12%;top:12%;width:76%;height:76%;border-radius:50%;object-fit:cover"><img src="./assets/958566d304b692ae01c4d674dead5da0.png" alt="Frega Growth Points: Megasports Warehouse" style="position:absolute;inset:0;width:100%;height:100%"></div>
+<p style="flex:1;margin:0;font-size:16.7px;color:#4C4C4C">Megasports Warehouse</p>
+<a href="ComingLater.dc.html" aria-label="Chat with the shop" style="align-self:flex-start"><span class="ic i-chat" aria-hidden="true" style="width:30px;height:26px;background:#4A8A68;"></span></a></div>
+<p style="margin:16px 0 0;font-size:15.9px;line-height:1.3">Multisport Smartwatch (Various colour options available). The premium Strivora X9 multisport GPS smartwatch is built for those who are always up for a challenge.</p>
+<p style="margin:26px 0 10px;font-size:14px">Size: {{sizeLabel}}</p>
+<div style="display:flex;gap:9px"><sc-for list="{{ sizes }}" as="z" hint-placeholder-count="2"><button onClick="{{ z.pick }}" aria-pressed="{{z.on}}" style="width:47px;height:40px;border-radius:8px;font-family:inherit;font-size:12px;cursor:pointer;{{z.style}}">{{z.label}}</button></sc-for></div>
+<p style="margin:24px 0 10px;font-size:14px">Colour: {{colourLabel}}</p>
+<div class="hs" style="gap:9px"><sc-for list="{{ colours }}" as="c" hint-placeholder-count="4"><button onClick="{{ c.pick }}" aria-label="{{c.name}}" aria-pressed="{{c.on}}" style="flex:none;width:96px;height:96px;border-radius:8px;padding:0;overflow:hidden;cursor:pointer;background:#fff;{{c.style}}"><img src="{{c.img}}" alt="" style="width:100%;height:100%;object-fit:cover;display:block"></button></sc-for></div>
+<p style="margin:26px 0 0;font-size:16px;color:#FF0000">Available: {{avail}}</p>
+<div style="margin-top:18px;border:2px solid #1A38B9;border-radius:10px;padding:12px 14px"><p style="margin:0;font-size:16px;font-weight:900">Buy now · collect from today, within 14 days</p><p style="margin:3px 0 0;font-size:13.5px;color:#444">At Megasports Warehouse. Open Mon to Sat, 9:00am to 5:30pm.</p></div>
+<div style="display:flex;align-items:center;gap:12px;margin-top:18px"><span style="font-size:14px;flex:1">Quantity <span style="color:#7D7D7D">(max {{maxPer}} per customer)</span></span>
+<button onClick="{{ qDown }}" aria-label="Fewer" style="width:38px;height:38px;border-radius:8px;border:1px solid #717171;background:#fff;font-family:inherit;font-size:20px;cursor:pointer">−</button><span style="font-size:18px;font-weight:900;min-width:20px;text-align:center">{{qty}}</span><button onClick="{{ qUp }}" aria-label="More" style="width:38px;height:38px;border-radius:8px;border:1px solid #717171;background:#fff;font-family:inherit;font-size:20px;cursor:pointer">+</button></div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;padding-top:12px;border-top:1px solid #E6E6E6"><span style="font-size:16px;font-weight:700">Total</span><span style="font-size:22px;font-weight:900;color:#4DA300">{{total}}</span></div>
+<h2 style="margin:30px 0 14px;font-size:21.2px;font-weight:700">More information</h2>
+<p style="margin:0 0 14px;font-size:15.9px;line-height:1.3">Boasting a brighter AMOLED display and high strength titanium bezel. Get enhanced stamina and endurance tracking plus smoother, more intuitive routable maps and enhancements to rowing and rucking activities.</p><p style="margin:0 0 14px;font-size:15.9px;line-height:1.3">The all-new Strivora Story feature lets you record and share multiple days of activities as a cohesive storyline. Guide your way after dark with the built-in LED flashlight and keep the adventure going with battery life for your greatest adventures.</p>
+<h2 style="margin:6px 0 14px;font-size:21.2px;font-weight:700">Terms and Conditions</h2>
+<p style="margin:0 0 10px;font-size:15.9px;line-height:1.3">Pay in the Frega app and collect in person. The offer must be bought before the time shown at the top. Only the buyer’s Frega account can collect. Buying adds you to the shop’s Frega customer list; you choose whether to get their offers.</p>
+<p style="margin:0 0 10px;font-size:15.9px;line-height:1.3">Collect within 14 days. We remind you before the deadline, and you can add 7 days once. Not collected in time? You get your money back automatically. Food made fresh must be collected the same day and isn’t refunded if it isn’t collected. For a refund before collecting, visit the shop, scan to collect and ask staff to refund.</p>
+<div style="background:#F5F5F5;border-radius:8px;padding:10px 12px;font-size:13px;color:#444;line-height:1.5;margin-bottom:12px"><p style="margin:0"><span aria-hidden="true" style="display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px;-webkit-mask:url(./assets/679c195280cf90d77b8951985f27bdb9.png) center/contain no-repeat;mask:url(./assets/679c195280cf90d77b8951985f27bdb9.png) center/contain no-repeat;background:#7A7A7A"></span>Maximum {{maxPer}} per customer.</p><p style="margin:4px 0 0"><span aria-hidden="true" style="display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px;-webkit-mask:url(./assets/679c195280cf90d77b8951985f27bdb9.png) center/contain no-repeat;mask:url(./assets/679c195280cf90d77b8951985f27bdb9.png) center/contain no-repeat;background:#7A7A7A"></span>Food and drink: allergens and ingredients must be checked with the seller.</p></div></div>
+<div style="position:sticky;bottom:0;z-index:4;background:#fff"><sc-if value="{{ toastOn }}" hint-placeholder-val="{{ false }}"><div role="status" style="position:absolute;left:16px;right:16px;bottom:calc(100% + 12px);background:#1F1F1F;color:#fff;border-radius:14px;padding:12px 14px;display:flex;align-items:center;gap:12px;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:6;font-family:Lato,system-ui,sans-serif;text-align:left"><span class="ic i-heart" aria-hidden="true" style="flex:none;width:22px;height:20px;background:{{toastHeart}};"></span><div style="flex:1;min-width:0"><p style="margin:0;font-size:15px;font-weight:700;line-height:1.25">{{toastTitle}}</p><sc-if value="{{ toastSaved }}" hint-placeholder-val="{{ true }}"><p style="margin:2px 0 0;font-size:13px;line-height:1.35;color:#D6D6D6">We'll remind you before it ends.</p></sc-if></div><sc-if value="{{ toastSaved }}" hint-placeholder-val="{{ true }}"><a href="CustDrops.dc.html" style="flex:none;color:#FFB3C3;font-size:14px;font-weight:700">View</a></sc-if></div></sc-if>
+<span aria-hidden="true" style="position:absolute;left:0;right:0;top:-14px;height:14px;background:linear-gradient(to bottom,rgba(0,0,0,0),rgba(0,0,0,.14));pointer-events:none"></span>
+
+<div style="background:#fff;padding:9px 26.67px 14px;display:flex;gap:7px">
+<a class="pill" href="PsdAll.dc.html" style="background:#515151">Back to Deals</a>
+<sc-if value="{{ ready }}" hint-placeholder-val="{{ true }}"><a class="pill" href="BeforePay.dc.html" style="background:#FF700D">Grab This Offer</a></sc-if>
+<sc-if value="{{ notReady }}" hint-placeholder-val="{{ false }}"><button class="pill" disabled style="background:#FFD4B6;cursor:not-allowed">Grab This Offer</button></sc-if>
+</div><nav aria-label="Main" style="background:#fff;border-top:1px solid #9B9B9B;padding:12px 8px 8px;display:flex;justify-content:space-around;align-items:flex-start;flex:none">
+<a class="navl" href="HomeRev.dc.html"><span class="ic i-home" aria-hidden="true" style="width:24px;height:21px;background:#000;"></span><span>Home</span></a><a class="navl" href="ComingLater.dc.html"><span class="ic i-video" aria-hidden="true" style="width:27px;height:18px;background:#7A7A7A;"></span><span>Help</span></a><a class="navl" href="ComingLater.dc.html"><span class="ic i-cog" aria-hidden="true" style="width:23px;height:23px;background:#7A7A7A;"></span><span>Settings</span></a><a class="navl" href="ComingLater.dc.html"><span class="ic i-info" aria-hidden="true" style="width:23px;height:23px;background:#7A7A7A;"></span><span>Info</span></a>
+</nav>
+<div style="background:#fff;padding:6px 0 8px;display:flex;justify-content:center;flex:none" aria-hidden="true"><span style="width:133px;height:5px;border-radius:3px;background:#000"></span></div></div><sc-if value="{{ shOpen }}"><div style="position:fixed;inset:0;z-index:9999;font-family:Lato,system-ui,sans-serif"><div onClick="{{ shClose }}" style="position:absolute;inset:0;background:rgba(15,12,40,.55)"></div><div role="dialog" aria-label="{{ shTitle }}" style="position:absolute;left:14px;right:14px;top:86px;background:#fff;border-radius:20px;padding:14px 16px 16px;box-shadow:0 18px 40px rgba(0,0,0,.35);color:#000;text-align:left"><div style="display:flex;align-items:center;gap:10px"><p style="flex:1;margin:0;font-size:19px;font-weight:900">{{ shTitle }}</p><span style="flex:none;display:inline-flex;align-items:center;gap:5px;height:26px;padding:0 10px;border-radius:999px;background:#DDF2E4;color:#1E7A43;font-size:12.5px;font-weight:900">✓ Link copied</span><button onClick="{{ shClose }}" aria-label="Close" style="flex:none;border:none;background:none;padding:2px;font:inherit;font-size:24px;line-height:1;color:#515151;cursor:pointer">×</button></div><div style="display:flex;align-items:center;gap:12px;margin-top:12px;padding:10px;border-radius:14px;background:#F6F8F7"><img src="./assets/74fa9822556e27fbc03b835e05a146ff.jpg" alt="" style="flex:none;width:52px;height:52px;border-radius:12px;object-fit:cover;background:#F1F1F1"><span style="flex:1;min-width:0"><span style="display:block;font-size:15.5px;font-weight:900;line-height:1.25">{{ shName }}</span><span style="display:block;margin-top:2px;font-size:13px;color:#515151">{{ shSub }}</span><span style="display:block;margin-top:3px;font-size:12.5px;color:#1A38B9;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ shLink }}</span></span></div><p style="display:flex;align-items:center;gap:8px;margin:10px 0 0;padding:8px 11px;border-radius:12px;background:#FFF4EC;font-size:14px;line-height:1.35;color:#5A2A12"><span aria-hidden="true" style="font-size:22px;line-height:1"><span style="display:inline-block;font-size:.5em;margin-right:-.22em;vertical-align:.55em">🎁</span>☕</span><span>If they join through it, you both get a free coffee or gift.</span></p><p style="margin:12px 0 5px;font-size:13.5px;font-weight:700;color:#515151">Your message <span style="font-weight:400">(change it if you like)</span></p><textarea rows="3" value="{{ shText }}" onInput="{{ shSetText }}" aria-label="Your message" style="width:100%;box-sizing:border-box;border:1px solid #D9DBDE;border-radius:10px;padding:9px 11px;font:inherit;font-size:14.5px;line-height:1.4;resize:none"></textarea><div style="display:flex;gap:8px;margin-top:10px"><button onClick="{{ shWA }}" style="flex:1;height:44px;border-radius:999px;border:none;background:#1E7A43;color:#fff;font:inherit;font-size:15px;font-weight:900;cursor:pointer">WhatsApp</button><button onClick="{{ shSMS }}" style="flex:1;height:44px;border-radius:999px;border:none;background:#1A38B9;color:#fff;font:inherit;font-size:15px;font-weight:900;cursor:pointer">Messages</button><button onClick="{{ shCopy }}" style="flex:1;height:44px;border-radius:999px;border:1.5px solid #D9DBDE;background:#fff;color:#000;font:inherit;font-size:15px;font-weight:900;cursor:pointer">Copy</button></div><sc-if value="{{ shToast }}"><p style="margin:8px 0 0;text-align:center;font-size:13.5px;font-weight:700;color:#1E7A43">{{ shToast }}</p></sc-if><p style="margin:10px 0 0;font-size:12px;line-height:1.4;color:#7A7A7A">You send it yourself. Frega never reads your contacts or messages your friends.</p></div></div></sc-if></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":375,"height":2161}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { s: 0, c: 1, q: 1 }; }
+
+  componentDidMount() { this.t = setInterval(() => this.setState({ now: Date.now() }), 1000); }
+  componentWillUnmount() { clearInterval(this.t); }
+  timer(key, startSecs) {
+    if (!this.start) this.start = Date.now();
+    const left = Math.max(0, startSecs - Math.floor((Date.now() - this.start) / 1000));
+    const h = Math.floor(left / 3600), m = Math.floor(left % 3600 / 60), s = left % 60;
+    const pct = Math.round(left / 21600 * 100), col = left >= 14400 ? '#5BC800' : left >= 9000 ? '#FFD400' : left >= 3600 ? '#FFAA00' : '#FF1A1A';
+    return { [key + 'time']: h + ':' + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'), [key + 'barStyle']: 'width:' + pct + '%;background:' + col };
+  }
+  toastVals() {
+    const t = this.state && this.state.toast;
+    return { toastOn: !!t, toastSaved: t === 'on', toastTitle: t === 'on' ? 'Saved to Favourites' : 'Removed from Favourites', toastHeart: t === 'on' ? '#FF4D6D' : '#9A9A9A' };
+  }
+  fav(key) {
+    const on = !!(this.state && this.state[key]);
+    return { [key + 'fav']: () => { this.setState({ [key]: !on, toast: on ? 'off' : 'on' }); clearTimeout(this.tt); this.tt = setTimeout(() => this.setState({ toast: null }), 3000); }, [key + 'favOn']: String(on), [key + 'heart']: on ? '#FF4D6D' : '#fff' };
+  }  shVals() {
+    const s = this.state || {}, msg = s.shText == null ? "Look at this DealDrop on Frega: Strivora X9 for \u00a3607.50 (25% off) at Megasports Warehouse." : s.shText, t = (m) => this.setState({ shToast: m });
+    return { shOpen: !!s.shOpen, shTitle: "Share this DealDrop", shName: "Strivora X9", shSub: "Megasports Warehouse \u00b7 \u00a3607.50, 25% off", shLink: "frega.app/d/strivorax9?r=H7K2", shText: msg, shToast: s.shToast || '',
+      shOpenIt: () => this.setState({ shOpen: true, shToast: '' }), shClose: () => this.setState({ shOpen: false }),
+      shSetText: (e) => this.setState({ shText: e && e.target ? e.target.value : '' }),
+      shWA: () => t('Opening WhatsApp with your message…'), shSMS: () => t('Opening Messages with your message…'), shCopy: () => t('Message and link copied') };
+  }
+
+  renderVals() {
+    const st = this.state || {};
+    const sizes = ['43mm', '47mm'];
+    const C = [['Slate Grey with Black Band', './assets/74fa9822556e27fbc03b835e05a146ff.jpg'], ['Titanium with Spark Orange Silicone Band', './assets/c38d7dbdd26e4aa0d434d68e3775f1ed.jpg'], ['Sandstone with Ivory Band', './assets/21591417d94476ca87d6b99f56823448.jpg'], ['Carbon Grey with Graphite Band', './assets/a2906695fcfd3419d36a78372b18f51e.jpg']];
+    const stock = { '0-0': 3, '0-1': 4, '0-2': 2, '0-3': 6, '1-0': 5, '1-1': 1, '1-2': 0, '1-3': 2 };
+    const s = st.s, c = st.c, chosen = s != null && c != null;
+    const n = chosen ? stock[s + '-' + c] : null;
+    return { ...this.toastVals(), ...this.shVals(), 
+      ...this.timer('a', 19097), ...this.fav('a'),
+      sizeLabel: s != null ? sizes[s] : '', colourLabel: c != null ? C[c][0] : '',
+      avail: chosen ? String(n) : '',
+      sizes: sizes.map((l, i) => ({ label: l, on: String(i === s), pick: () => this.setState({ s: i }), style: i === s ? 'border:1.5px solid #02B6D1;background:#DBF5F9;color:#000' : 'border:1px solid #717171;background:#fff;color:#000' })),
+      colours: C.map((x, i) => ({ name: x[0], img: x[1], on: String(i === c), pick: () => this.setState({ c: i }), style: i === c ? 'border:2px solid #02B6D1' : 'border:1px solid #BDBDBD' })),
+      pop: !!st.pop, openPop: () => this.setState({ pop: true }), closePop: () => this.setState({ pop: false }), ready: chosen && n > 0, notReady: !(chosen && n > 0), maxPer: 2, qty: st.q || 1, total: '£' + (607.5 * (st.q || 1)).toLocaleString('en-GB', { minimumFractionDigits: 2 }), qDown: () => this.setState({ q: Math.max(1, (st.q || 1) - 1) }), qUp: () => this.setState({ q: Math.min(2, (st.q || 1) + 1, chosen ? n : 2) })
+    };
+  }
+}
+</script>
+</body>
+</html>
